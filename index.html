@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>// PASSWORD_STRENGTH_CHECKER.EXE</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header class="terminal-header">
+      <span class="blink">█</span>
+      <h1>// PASSWORD_STRENGTH_CHECKER.EXE</h1>
+      <span class="status">[READY]</span>
+    </header>
+
+    <div class="settings-panel">
+      <div class="setting-group">
+        <label for="length"><span class="prompt">></span> LENGTH: <span id="length-value">12</span> chars</label>
+        <input type="range" id="length" min="6" max="32" value="12">
+      </div>
+
+      <div class="setting-group toggles">
+        <label class="toggle-label">
+          <input type="checkbox" id="include-numbers" checked>
+          <span class="toggle-switch"></span>
+          <span class="prompt">[0-9]</span> NUMBERS
+        </label>
+        <label class="toggle-label">
+          <input type="checkbox" id="include-special" checked>
+          <span class="toggle-switch"></span>
+          <span class="prompt">[!@#$]</span> SPECIAL_CHARS
+        </label>
+      </div>
+    </div>
+
+    <div class="password-section">
+      <div class="input-wrapper">
+        <span class="input-prefix">></span>
+        <input type="password" id="password" placeholder="awaiting_input...">
+        <button type="button" id="generate-btn" title="Generate">EXEC</button>
+        <button type="button" id="toggle-visibility" title="Show/Hide">DECRYPT</button>
+      </div>
+
+      <div class="strength-container">
+        <div class="strength-bar" id="strength-bar"></div>
+      </div>
+      <div class="strength-label" id="strength-label"><span class="prompt">//</span> awaiting_input...</div>
+    </div>
+
+    <footer class="terminal-footer">
+      <p class="tip"><span class="prompt">//</span> TIP: 8+ chars, mixed charset = higher entropy</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

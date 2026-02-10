@@ -1,0 +1,7 @@
+{
+  "name": "password-strength-checker-terminal",
+  "version": "1.0.0",
+  "description": "Terminal password strength checker",
+  "main": "index.js",
+  "type": "module"
+}
